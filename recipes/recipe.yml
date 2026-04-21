@@ -39,6 +39,13 @@ modules:
   - type: rpm-ostree
     install:
       - zsh
+      - htop
+      - ripgrep
+      - fd-find
+      - jq
+      - fzf
+      - bat
+      - eza
 
   - type: default-flatpaks
     configurations:
@@ -58,12 +65,10 @@ modules:
           - org.kde.skanpage
         install:
           - org.gnome.Builder
-          - app.devsuite.Ptyxis
           - org.gnome.Loupe
           - app.zen_browser.zen
           - com.valvesoftware.Steam
           - org.gnome.Evince
-          - com.discordapp.Discord
           - dev.zed.Zed
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
